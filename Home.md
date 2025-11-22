@@ -18,7 +18,7 @@ This document is designed for replication and experimentation. It includes exper
 
 The Aharonov–Bohm (1959) experiment shows that electromagnetic potentials $\phi$ and $\mathbf{A}$ influence the phase of charged particles even in regions where both $\mathbf{E} = 0$ and $\mathbf{B} = 0$. This suggests that potentials contain physical information not captured solely by the fields.
 
-Traditional electromagnetism treats (\mathbf{E}) and (\mathbf{B}) as fundamental, while potentials are regarded as gauge-dependent mathematical conveniences. However, gauge freedom—particularly in non-local gauges such as Coulomb—leads to apparent instantaneous adjustments incompatible with relativity.
+Traditional electromagnetism treats $\mathbf{E}$ and $\mathbf{B}$ as fundamental, while potentials are regarded as gauge-dependent mathematical conveniences. However, gauge freedom—particularly in non-local gauges such as Coulomb—leads to apparent instantaneous adjustments incompatible with relativity.
 
 Inspired by Alexandre Martins (2008, 2012), the fluid hypothesis reframes electromagnetism as **aether hydrodynamics**. The aether is composed of discrete cells filled with a compressible, viscous electromagnetic fluid. Charges act as:
 
@@ -47,8 +47,8 @@ In this model, the aether consists of an infinitesimal cellular lattice filled w
 3. **Viscous Drag Between Charges and Fluid**
 
 The electromagnetic potentials represent:
-
-* **(\phi(\mathbf{r}, t))** — fluid density
+xxx
+- $\phi(\mathbf{r}, t)$ — fluid density
 * **(\mathbf{A}(\mathbf{r}, t))** — fluid velocity
 
 The Poisson-type equations emerge naturally:
