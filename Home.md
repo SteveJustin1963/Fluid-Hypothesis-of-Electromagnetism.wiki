@@ -165,7 +165,7 @@ Force:
 
 #### **Predictions**
 
-* Coulomb’s law emerges: ( F \propto 1/r^2 ).
+* Coulomb’s law emerges: $F \propto 1/r^2$
 * Deviations may appear if fluid compressibility is finite.
 
 ---
@@ -193,8 +193,8 @@ P \propto -\frac{1}{2}\rho\,|\mathbf{A}|^2.
 
 #### **Prediction**
 
-* (F \propto I_1 I_2 / d)
-* The term ((\mathbf{v}\cdot\nabla)\mathbf{A}) explains perpendicular force behavior without cross-product formalism.
+- $F \propto I_1 I_2 / d$
+- The term $(\mathbf{v}\cdot\nabla)\mathbf{A}$ explains perpendicular force behavior without cross-product formalism.
 
 ---
 
