@@ -54,8 +54,8 @@ The aether is modeled as a lattice of infinitesimal cells, each filled with elec
 
 The potentials arise directly from these properties:
 
-* ($\phi$) → density field
-* ($\mathbf{A}$) → velocity field
+- $\phi$ → density field
+- $\mathbf{A}$ → velocity field
 
 The corresponding Poisson equations are:
 
