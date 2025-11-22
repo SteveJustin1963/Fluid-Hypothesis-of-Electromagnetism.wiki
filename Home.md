@@ -47,9 +47,9 @@ In this model, the aether consists of an infinitesimal cellular lattice filled w
 3. **Viscous Drag Between Charges and Fluid**
 
 The electromagnetic potentials represent:
-xxx
+
 - $\phi(\mathbf{r}, t)$ — fluid density
-* **(\mathbf{A}(\mathbf{r}, t))** — fluid velocity
+- $\mathbf{A}(\mathbf{r}, t)$ — fluid velocity
 
 The Poisson-type equations emerge naturally:
 
@@ -59,7 +59,7 @@ The Poisson-type equations emerge naturally:
 \nabla^2 \mathbf{A} = -\mu_0 \mathbf{J},
 ```
 
-where (\rho) is charge density and (\mathbf{J}) is current density.
+where $\rho$ is charge density and $\mathbf{J}$ is current density.
 
 The Lorentz force arises from pressure gradients and fluid drag:
 
@@ -102,9 +102,9 @@ which yields wave equations:
 ```
 
 Interpretation:
-
-* **(\nabla\cdot\mathbf{A} < 0)** → inflow → increases density (\phi)
-* **(\nabla\cdot\mathbf{A} > 0)** → outflow → decreases (\phi)
+xxx
+- $\nabla\cdot\mathbf{A} < 0$ → inflow → increases density $\phi$
+- $\nabla\cdot\mathbf{A} > 0$ → outflow → decreases $\phi$
 
 Non-Lorenz gauges imply instantaneous non-local fluid redistribution—violating causality.
 
