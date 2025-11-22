@@ -141,8 +141,8 @@ Procedure:
 ### **2. Electrostatic Forces**
 
 #### **Setup**
-xxx
-* Two oppositely charged objects $(±(10^{-6}) C)$
+
+* Two oppositely charged objects $(±10^{-6}C)$
 * Torsion balance or deflection measurement
 * Adjustable separation (1–20 cm)
 
