@@ -127,26 +127,22 @@ Procedure:
 1. Split the electron beam along two paths encircling the solenoid.
 2. Record baseline interference (solenoid off).
 3. Apply DC current (∼1 A). Confirm $\mathbf{B} = 0$ outside.
-4. Measure phase shift: $\Delta\theta = \frac{q}{\hbar}\oint\mathbf{A}\cdot d\mathbf{l}$   xxx
+4. Measure phase shift: $\Delta\theta = \frac{q}{\hbar}\oint\mathbf{A}\cdot d\mathbf{l}$   
 
 5. Vary current between 0.1–2 A.
 
 #### **Predicted Outcomes**
 
 * Fringe shift proportional to current (I) even in field-free regions.
-* Fluid interpretation: the solenoid imparts an azimuthal swirl in (\mathbf{A}), altering electron wave phase.
-* Confirms flux quantization:
-  [
-  \Delta\theta = 2\pi\frac{\Phi}{\Phi_0}, \qquad \Phi_0 = \frac{h}{e}.
-  ]
+* Fluid interpretation: the solenoid imparts an azimuthal swirl in $\mathbf{A}$, altering electron wave phase.
+* Confirms flux quantization: $\Delta\theta = 2\pi\frac{\Phi}{\Phi_0}, \qquad \Phi_0 = \frac{h}{e}$
 
----
 
 ### **2. Electrostatic Forces**
 
 #### **Setup**
-
-* Two oppositely charged objects (±(10^{-6}) C)
+xxx
+* Two oppositely charged objects $±(10^{-6}) C$
 * Torsion balance or deflection measurement
 * Adjustable separation (1–20 cm)
 
