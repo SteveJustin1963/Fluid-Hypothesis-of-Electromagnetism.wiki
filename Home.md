@@ -102,7 +102,7 @@ which yields wave equations:
 ```
 
 Interpretation:
-xxx
+
 - $\nabla\cdot\mathbf{A} < 0$ → inflow → increases density $\phi$
 - $\nabla\cdot\mathbf{A} > 0$ → outflow → decreases $\phi$
 
@@ -127,12 +127,12 @@ Procedure:
 1. Split the electron beam along two paths encircling the solenoid.
 2. Record baseline interference (solenoid off).
 3. Apply DC current (∼1 A). Confirm $\mathbf{B} = 0$ outside.
-4. Measure phase shift:
+4. Measure phase shift:xxx
+
 ```math
-   [
    \Delta\theta = \frac{q}{\hbar}\oint\mathbf{A}\cdot d\mathbf{l}.
-   ]
-```xxx
+```
+
 5. Vary current between 0.1–2 A.
 
 #### **Predicted Outcomes**
