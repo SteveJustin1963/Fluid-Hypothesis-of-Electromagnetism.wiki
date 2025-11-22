@@ -5,7 +5,7 @@
 ## **Abstract**
 
 This document outlines the theoretical framework presented in *A Fluid Hypothesis of Electromagnetism* (Inductica, 2025), which proposes that electromagnetic phenomena emerge from the dynamics of a hypothetical **electromagnetic fluid** permeating a discrete cellular aether. In this model, the electromagnetic potentials
-($\phi$) (scalar potential) and (\mathbf{A}) (vector potential) represent, respectively, the **fluid density** and **fluid velocity** fields within this medium.
+($\phi$) (scalar potential) and ($\mathbf{A}$) (vector potential) represent, respectively, the **fluid density** and **fluid velocity** fields within this medium.
 
 Motivated by the Aharonov–Bohm (AB) effect, the hypothesis treats potentials as physically real, mediating local forces through pressure gradients, drag interactions, and Bernoulli-type behaviors. The framework emphasizes the **Lorenz gauge** as the only gauge compatible with strict locality and finite propagation speed.
 
@@ -17,9 +17,9 @@ This document summarizes the theory, outlines experimental setups, and provides 
 
 ### **Background**
 
-The Aharonov–Bohm effect (1959) demonstrates that electromagnetic potentials (\phi) and (\mathbf{A}) influence quantum phases even in regions where electric and magnetic fields vanish. This suggests that potentials encode deeper physical information than classical field formulations admit.
+The Aharonov–Bohm effect (1959) demonstrates that electromagnetic potentials ($\phi$) and ($\mathbf{A}$) influence quantum phases even in regions where electric and magnetic fields vanish. This suggests that potentials encode deeper physical information than classical field formulations admit.
 
-Conventional electromagnetism treats the fields (\mathbf{E}) and (\mathbf{B}) as fundamental, relegating potentials to gauge-dependent convenience. However, non-local gauge transformations—particularly in the Coulomb gauge—imply instantaneous adjustments inconsistent with relativity.
+Conventional electromagnetism treats the fields ($\mathbf{E}$) and ($\mathbf{B}$) as fundamental, relegating potentials to gauge-dependent convenience. However, non-local gauge transformations—particularly in the Coulomb gauge—imply instantaneous adjustments inconsistent with relativity.
 
 This fluid-dynamic hypothesis, building on Alexandre Martins’ work (2008, 2012), models space as a **cellular aether** filled with an **incompressible, viscous electromagnetic fluid**. Charges modify this fluid:
 
@@ -28,8 +28,8 @@ This fluid-dynamic hypothesis, building on Alexandre Martins’ work (2008, 2012
 
 The potentials then acquire direct physical meaning:
 
-* (\phi(\mathbf{r},t)) → fluid density
-* (\mathbf{A}(\mathbf{r},t)) → fluid velocity
+* ($\phi(\mathbf{r},t)$) → fluid density
+* ($\mathbf{A}(\mathbf{r},t)$) → fluid velocity
 
 This view reduces Maxwell’s four equations into a set of coupled fluid equations describing how charges create flow and how flow exerts force on charges.
 
@@ -54,8 +54,8 @@ The aether is modeled as a lattice of infinitesimal cells, each filled with elec
 
 The potentials arise directly from these properties:
 
-* (\phi) → density field
-* (\mathbf{A}) → velocity field
+* ($\phi$) → density field
+* ($\mathbf{A}$) → velocity field
 
 The corresponding Poisson equations are:
 
