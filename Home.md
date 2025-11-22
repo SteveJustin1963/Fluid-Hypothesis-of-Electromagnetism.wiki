@@ -120,7 +120,7 @@ Non-Lorenz gauges imply instantaneous non-local fluid redistribution—violating
 * Electron gun (~100 eV)
 * Double-slit or interferometer (1 mm slit separation)
 * Fluorescent screen
-* Vacuum chamber ((10^{-6}) Torr)
+* Vacuum chamber $(10^{-6}) Torr$
 
 Procedure:
 
