@@ -204,8 +204,8 @@ P \propto -\frac{1}{2}\rho\,|\mathbf{A}|^2.
 
 Procedure:
 
-1. Apply ramp current ( dI/dt = 1,\text{A/s} ).
-2. Measure back EMF ( V = -L,dI/dt ).
+1. Apply ramp current $dI/dt = 1,\text{A/s}$
+2. Measure back EMF $V = -L,dI/dt$
 
 Fluid interpretation:
 
@@ -227,7 +227,7 @@ Issue:
 
 Prediction:
 
-* Requires time-delayed propagation of (\mathbf{A}) waves.
+* Requires time-delayed propagation of $\mathbf{A}$ waves.
 
 ---
 
@@ -242,7 +242,7 @@ Prediction:
 #### **Procedure**
 
 1. Inject step current.
-2. Measure (\mathbf{A}) change along cable.
+2. Measure $\mathbf{A}$ change along cable.
 3. Observe propagation delay:
 
 ```math
@@ -298,11 +298,3 @@ If experimentally confirmed, this model would imply the existence of a tangible 
 
 ---
 
-If you want:
-
-✅ a fully styled GitHub `README.md`
-✅ ASCII diagrams of the fluid flow
-✅ Python simulations for each section
-✅ MINT code supplements
-
-Just tell me.
