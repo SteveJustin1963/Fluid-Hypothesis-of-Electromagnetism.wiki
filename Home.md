@@ -4,7 +4,7 @@
 ## **Abstract**
 
 This document summarizes the theoretical framework presented in *A Fluid Hypothesis of Electromagnetism* (Inductica, 2025). The hypothesis proposes that electromagnetic phenomena arise from the dynamics of a hypothetical **electromagnetic fluid** that permeates a discrete cellular aether. In this model, the electromagnetic potentials
-(\phi) (scalar potential) and (\mathbf{A}) (vector potential) correspond directly to the **density** and **velocity** of this fluid.
+$\phi$ (scalar potential) and (\mathbf{A}) (vector potential) correspond directly to the **density** and **velocity** of this fluid.
 
 Motivated by the Aharonov–Bohm (AB) effect, the framework unifies electrostatic, magnetic, and inductive forces as emergent behaviors of pressure gradients, viscosity, drag, and Bernoulli-like effects within the aether. The Lorenz gauge is emphasized as the only gauge compatible with strict locality and finite propagation speed. Key experimental validations include AB phase shifts and Lorentz force behavior, while challenges—such as mutual inductance—are highlighted.
 
