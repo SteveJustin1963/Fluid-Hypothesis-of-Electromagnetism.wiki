@@ -28,8 +28,8 @@ This fluid-dynamic hypothesis, building on Alexandre Martins’ work (2008, 2012
 
 The potentials then acquire direct physical meaning:
 
-* ($\phi(\mathbf{r},t)$) → fluid density
-* ($\mathbf{A}(\mathbf{r},t)$) → fluid velocity
+- $\phi(\mathbf{r},t)$ → fluid density
+- $\mathbf{A}(\mathbf{r},t)$ → fluid velocity
 
 This view reduces Maxwell’s four equations into a set of coupled fluid equations describing how charges create flow and how flow exerts force on charges.
 
