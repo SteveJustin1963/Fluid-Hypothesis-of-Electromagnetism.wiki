@@ -2973,3 +2973,6 @@ Electron angular frequency | Has intrinsic (Dirac), de Broglie, and orbital freq
 
 - https://en.wikipedia.org/wiki/Zitterbewegung
 
+
+In physics, the Zitterbewegung (German pronunciation: [ˈtsɪtɐ. bəˌveːɡʊŋ], from German zittern 'to tremble, jitter' and Bewegung 'motion') is the theoretical prediction of a rapid oscillatory motion of elementary particles that obey relativistic wave equations.
+
