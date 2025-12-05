@@ -148,7 +148,7 @@ Procedure:
 
 #### **Fluid Interpretation**
 
-A charge density creates curvature in (\phi):
+A charge density creates curvature in ($\phi$):
 
 ```math
 \nabla^2\phi = -\frac{\rho}{\epsilon_0}.
